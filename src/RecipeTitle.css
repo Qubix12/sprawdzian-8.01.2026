@@ -1,0 +1,14 @@
+.heading{
+    font-weight: bold;
+
+}
+.over{
+    color: green;
+
+}
+.under{
+    color: red;
+}
+*{
+    text-align: left;
+}
